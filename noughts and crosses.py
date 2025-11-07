@@ -68,7 +68,7 @@ def play_game():
         
         displayboard()
 
-        # Check for win after every move
+       
         if check_win(board, current_player):
             print("Player", current_player, "wins!")
             return
